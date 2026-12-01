@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ScooterRental.Api/ScooterRental.Api.csproj" />
+  <Project Path="ScooterRental.UnitTests/ScooterRental.UnitTests.csproj" />
+  <Project Path="ScooterRental.IntegrationTests/ScooterRental.IntegrationTests.csproj" />
+</Solution>
